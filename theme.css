@@ -1,0 +1,102 @@
+/**
+ * Revenge Theme – Red Moon Contrast
+ * Put your image URL below
+ */
+
+:root {
+  /* === IMAGE === */
+  --dm-bg-image: url("YOUR_IMAGE_URL_HERE");
+
+  /* === MAIN COLORS (matched to image) === */
+  --accent-red: #ff2a2a;
+  --accent-dark-red: #8b0000;
+  --accent-cyan: #00eaff;
+  --accent-teal: #008b8b;
+
+  /* === BACKGROUND LAYERS === */
+  --bg-dark: rgba(10, 10, 15, 0.85);
+  --bg-darker: rgba(5, 5, 10, 0.95);
+  --bg-overlay: rgba(0, 0, 0, 0.6);
+
+  /* === TEXT === */
+  --text-main: #ffffff;
+  --text-muted: #b5b5b5;
+}
+
+/* === DM BACKGROUND === */
+.chatContent-3KubbW,
+.container-2cd8Mz,
+.content-1jQy2l {
+  background: 
+    linear-gradient(var(--bg-overlay), var(--bg-overlay)),
+    var(--dm-bg-image) center/cover no-repeat fixed !important;
+}
+
+/* === SIDEBAR === */
+.sidebar-1tnWFu {
+  background: var(--bg-darker) !important;
+}
+
+/* === CHAT AREA === */
+.scroller-kQBbkU {
+  background: transparent !important;
+}
+
+/* === MESSAGE INPUT === */
+.channelTextArea-1FufC0 {
+  background: var(--bg-dark) !important;
+  border: 1px solid var(--accent-red);
+  border-radius: 10px;
+}
+
+/* === MESSAGES === */
+.message-2CShn3 {
+  background: rgba(0, 0, 0, 0.4);
+  margin: 4px 8px;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+/* === USERNAME COLORS === */
+.username-h_Y3Us {
+  color: var(--accent-cyan) !important;
+}
+
+/* === LINKS === */
+a {
+  color: var(--accent-red) !important;
+}
+
+/* === BUTTONS / HOVER === */
+.button-f2h6uQ:hover {
+  background: var(--accent-red) !important;
+  color: white !important;
+}
+
+/* === SCROLLBAR === */
+::-webkit-scrollbar-thumb {
+  background: var(--accent-red);
+  border-radius: 10px;
+}
+
+/* === TOP BAR === */
+.title-31SJ6t {
+  background: var(--bg-dark) !important;
+  border-bottom: 1px solid var(--accent-cyan);
+}
+
+/* === MEMBER LIST (if visible) === */
+.members-3WRCEx {
+  background: var(--bg-darker) !important;
+}
+
+/* === HOVER EFFECTS === */
+.message-2CShn3:hover {
+  background: rgba(255, 0, 0, 0.15);
+}
+
+/* === SELECTION === */
+::selection {
+  background: var(--accent-red);
+  color: white;
+}
